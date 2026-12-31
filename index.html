@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>古文史期末重点 · 点击背诵自测版</title>
+<title>古文史 · 专注背诵</title>
 <style>
   :root {
     --teal: #006862;
@@ -515,18 +515,131 @@
 body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box){display:block}
 body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box)>:not(.chain-box){display:none!important}
 .logic-on .chain-box{align-items:flex-start}
-@media(max-width:620px){.logic-on .chain-box{display:block}.logic-on .chain-tag{display:block;margin-bottom:4px}.logic-on .chain-step{min-height:32px}}</style></head>
-<body class="mode-hide">
+@media(max-width:620px){.logic-on .chain-box{display:block}.logic-on .chain-tag{display:block;margin-bottom:4px}.logic-on .chain-step{min-height:32px}}</style><style>
+/* Blue & white focus layout. Original question content and learning controls are retained. */
+:root{--teal:#245cb5;--teal-soft:#edf4ff;--teal-mid:#c6daf7;--ink:#172b49;--mut:#60748f;--red:#704691;--red-soft:#f5effb;--bg:#f5f8fd;--card-bg:#fff;--border:#dbe5f4}
+body{font-size:17px;line-height:1.85;background:var(--bg);color:var(--ink)}
+button,input,select{font:inherit}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #8dbafa;outline-offset:3px}
+.topbar{position:static;top:auto;z-index:auto;background:transparent;border:0;box-shadow:none;backdrop-filter:none;padding:0 20px}
+.topbar-inner{max-width:1000px;margin:0 auto}
+.home-view .main,.home-view .focus-header,.focus-view .home-hero,.focus-view .home-modules,.focus-view .source-note{display:none}
+.home-hero{padding:48px 4px 28px}
+.eyebrow{font-size:13px;letter-spacing:.12em;font-weight:700;color:#5275ab}
+.home-hero h1{font-size:clamp(36px,6.3vw,61px);line-height:1.15;letter-spacing:-.05em;margin:12px 0;color:#122a4b;font-weight:800}
+.home-hero h1 span{color:#245cb5}
+.home-hero p{color:#546a87;margin:14px 0 19px;font-size:18px}
+.home-summary{display:flex;flex-wrap:wrap;gap:8px 16px;color:#46618a;font-size:13px}
+.home-summary span{background:white;border:1px solid var(--border);border-radius:10px;padding:5px 11px}
+.progress-wrap{font-size:14px;gap:14px;margin-top:20px}
+.prog-bar{background:#e0e9f6;width:clamp(100px,30vw,280px);height:8px}
+.prog-fill{background:#245cb5}
+.section-heading{display:flex;gap:12px;align-items:baseline;justify-content:space-between;margin:10px 4px 15px}
+.section-heading h2{margin:0;font-size:21px}
+.section-heading>span{font-size:13px;color:var(--mut)}
+.module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.module-card.tab-btn{display:flex;flex-direction:column;text-align:left;align-items:stretch;position:relative;background:#fff;border:1px solid #dbe5f4;border-radius:15px;padding:18px 19px 16px;min-height:166px;color:var(--ink);box-shadow:0 2px 7px rgba(30,74,126,.035);transition:transform .15s ease,box-shadow .15s ease,border-color .15s}
+.module-card.tab-btn:hover,.module-card.tab-btn.active{border-color:#86afe6;background:#fff;color:var(--ink);box-shadow:0 5px 18px rgba(30,74,126,.09)}
+.module-card.tab-btn:hover{transform:translateY(-2px)}
+.module-index{font-size:12px;letter-spacing:.08em;font-weight:700;color:#245cb5}
+.module-title{font-size:21px;line-height:1.5;font-weight:700;margin:5px 0}
+.module-desc{font-size:13px;color:var(--mut);font-weight:400}
+.module-bottom{display:flex;justify-content:space-between;align-items:center;color:#245cb5;font-weight:600;font-size:13px;margin:12px 0 6px}
+.module-bottom span:last-child{font-size:23px;line-height:1}
+.module-progress{display:block;background:#edf2fa;height:5px;border-radius:6px;overflow:hidden}
+.module-progress span{display:block;background:#245cb5;width:0;height:100%;border-radius:6px}
+.study-controls{margin:22px 0 8px;background:white;border:1px solid var(--border);border-radius:13px;padding:12px 15px}
+.study-controls summary{cursor:pointer;font-size:15px;font-weight:700;color:#245cb5;list-style:revert}
+.study-controls summary span{font-weight:400;font-size:12px;color:var(--mut);margin-left:10px}
+.ctrl-row{margin:14px 0 10px;gap:8px}
+.mode-group{display:flex;flex-wrap:wrap}
+.mode-btn,.ctrl-btn,.tier-select{font-size:13px;padding:8px 10px;min-height:38px}
+.ctrl-btn.active{background:#e7efff;border-color:#aecaf2;color:#245cb5}
+.search-input{min-width:175px;max-width:none;font-size:15px;min-height:38px}
+.filter-row{gap:8px}
+.source-note{font-size:12px;color:var(--mut);margin:25px 0 40px;text-align:center}
+.source-note a{color:#245cb5}
+.focus-view{background:#fff}
+.focus-header{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:23px 2px 5px}
+.nav-action{display:inline-flex;align-items:center;justify-content:center;min-height:42px;border:1px solid #ccdcf5;background:#fff;color:#245cb5;font-size:14px;font-weight:700;border-radius:10px;padding:8px 16px;cursor:pointer}
+.nav-action:hover{background:#edf4ff}
+.focus-title{font-size:clamp(24px,5vw,34px);font-weight:800;line-height:1.3;margin:16px 0 4px}
+.focus-count{color:var(--mut);font-size:13px}
+.focus-view .study-controls{margin-top:12px}
+.main{width:100%;max-width:1000px;margin:14px auto 50px;padding:0 20px 18px}
+.tip-banner{border:1px solid var(--border);border-left:3px solid #245cb5;font-size:14px;background:#f6f9ff;box-shadow:none;line-height:1.75;display:none}
+.focus-view .tip-banner{display:block}
+.sec-title-bar{color:#245cb5;background:#edf4ff;border:1px solid #dce7fa;border-radius:8px;font-size:17px;margin:20px 0 14px;padding:10px 13px}
+.tier-divider{font-size:14px;background:transparent;border:0;border-bottom:1px solid var(--border);margin:22px 0 12px;padding:5px 1px;color:#58739c}
+.q-card{border-radius:12px;border:1px solid var(--border);box-shadow:none;margin:0 0 14px}
+.q-card.t-1{border-left:3px solid #245cb5}
+.q-card.t-2{border-left:3px solid #9ebae4}
+.q-card.is-done{opacity:1;border-color:#a9c6ef}
+.q-card.is-done .q-head{background:#f0f6ff}
+.q-card.is-star{border-color:#86afe6;box-shadow:0 0 0 1px #86afe6}
+.q-card.is-star .btn-star{background:#e6efff;border-color:#9bbce9;color:#245cb5}
+.q-head{padding:14px 16px;background:#f8faff;gap:10px}
+.q-head:hover{background:#edf4ff}
+.q-head-main{align-items:baseline;gap:10px}
+.q-id{font-size:13px;color:#5c80b6}
+.q-title{font-size:18px;line-height:1.6;color:#142c4c}
+.q-head-right{gap:9px;flex-wrap:wrap}
+.q-meta{font-size:12px;color:#627b9c}
+.meta-red{color:#245cb5}
+.btn-mini{width:37px;height:36px;border-radius:9px;font-size:17px;color:#6c8db8}
+.exam-25,.exam-prev{background:#e9f1ff;color:#245cb5;border-color:#c4d8f8;font-size:11px}
+.q-veil{padding:13px 16px;background:#fff;border-top:1px dashed #d4e1f5;color:#4977b4;font-size:14px}
+.q-veil:hover{background:#edf4ff}
+.q-body{padding:18px 19px 21px;border-color:#e0eaf8;line-height:1.9;font-size:17px}
+.hl{color:#245cb5;background:transparent}
+body.mode-cloze .hl:not(.revealed){background:#dce8fc;border-bottom-color:#618ed0}
+body.mode-cloze .hl:not(.revealed):hover{background:#cbdcf9}
+body.mode-cloze .hl.revealed{color:#245cb5;background:#e7f0ff}
+.gloss-box,.poem-box,.supp-box,.chain-box{background:#f3f7fe;border-left-color:#81a8de;color:var(--ink);font-size:15px;line-height:1.8;margin-top:14px;padding:12px 14px}
+.gloss-tag,.poem-hdr,.supp-hdr,.chain-tag{color:#245cb5;background:#e6efff;border-color:#c5d9f5}
+.poem-lines{font-size:16px;color:var(--ink)}
+.chain-txt,.supp-txt{color:var(--ink)}
+.logic-on .chain-step{background:#dce8fc;color:#245cb5}
+.logic-on .chain-step[aria-expanded=true]{text-decoration-color:#6b9bdc}
+.chain-arrow{color:#7195c6}
+.ol-wrap{gap:7px}.ol-k0{padding:3px 0}.ol-k1{background:#edf4ff;padding:7px 10px}.ol-k2{margin-top:7px}.ol-k3{font-size:16px;line-height:1.85}
+.ol-ref{font-size:11px;color:#788ba6;width:84px}
+.kv-k{width:82px;font-size:15px}
+.cbody,.kv-v,.supp-txt,.ol-txt,.gloss-txt{text-align:start;overflow-wrap:anywhere}
+.focus-footer{padding:22px 0;text-align:center}
+@media(max-width:680px){
+ .topbar{padding:0 15px}.home-hero{padding-top:33px;padding-bottom:20px}.module-grid{gap:10px}.module-card.tab-btn{min-height:156px;padding:14px 12px}.module-title{font-size:18px}.module-desc,.module-bottom{font-size:12px}.section-heading>span{display:none}.main{padding:0 12px 16px;margin-top:10px}.focus-header{padding-top:17px}.q-head{padding:12px 13px}.q-head-right{width:100%;justify-content:flex-start}.q-actions{margin-left:auto}.q-title{font-size:17px}.q-body{font-size:16px;padding:14px 13px 18px}.ol-k3{font-size:15px;padding-left:12px}.gloss-box,.poem-box,.supp-box,.chain-box{padding:10px 11px}.kv-k{width:auto}.study-controls{padding:10px 12px}.ctrl-row{gap:6px}.mode-group{width:100%;justify-content:stretch}.mode-btn{flex:1;min-width:0;font-size:12px;padding:7px 5px}.search-input{flex:1 1 100%}.focus-view .section-heading{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body class="mode-hide home-view">
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="brand-row">
-      <div class="brand-title">古文史期末重点 · 点击背诵自测版 <small>共 268 题（22 道大题一线串联展开 · 右侧标注 83 张历年真题卡）</small></div>
-      <div class="progress-wrap">
-        <span id="stat-txt">已掌握 0 / 268 · 生疏 0</span>
-        <div class="prog-bar"><div class="prog-fill" id="prog-fill"></div></div>
-      </div>
+    <div class="home-hero">
+      <div class="eyebrow">期末复习 · 古代文学史</div>
+      <h1>古文史<span>复习</span></h1>
+      <p>选择一个模块，开始专注背诵。</p>
+      <div class="home-summary"><span>268 道考点</span><span>83 张历年真题卡</span><span>22 道大题与专题简答</span></div>
+      <div class="progress-wrap"><span id="stat-txt">已掌握 0 / 268 · 生疏 0</span><div class="prog-bar"><div class="prog-fill" id="prog-fill"></div></div></div>
     </div>
-    <div class="ctrl-row">
+    <div class="focus-header">
+      <div><button type="button" class="nav-action" id="go-home">← 首页</button><div class="focus-title" id="focus-title"></div><div id="focus-count" class="focus-count"></div></div>
+      <button type="button" class="nav-action" id="fullscreen">全屏</button>
+    </div>
+    <div class="home-modules">
+      <div class="section-heading"><h2>复习模块</h2><span>选择后进入独立阅读页</span></div>
+      <nav class="module-grid" aria-label="复习模块"><button type="button" class="tab-btn module-card" data-sec="obj"><span class="module-index">01</span><span class="module-title">客观小题</span><span class="module-desc">选择题 · 填空题</span><span class="module-bottom"><span data-count="obj">0 / 155 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="obj"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="ed"><span class="module-index">02</span><span class="module-title">编者与选本</span><span class="module-desc">编者 · 朝代 · 选本</span><span class="module-bottom"><span data-count="ed">0 / 24 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="ed"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="au"><span class="module-index">03</span><span class="module-title">作者与作品</span><span class="module-desc">作者 · 作品 · 朝代</span><span class="module-bottom"><span data-count="au">0 / 24 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="au"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="card"><span class="module-index">04</span><span class="module-title">文论资料卡</span><span class="module-desc">断句 · 阐释</span><span class="module-bottom"><span data-count="card">0 / 18 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="card"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="term"><span class="module-index">05</span><span class="module-title">名词解释</span><span class="module-desc">概念 · 关键词</span><span class="module-bottom"><span data-count="term">0 / 25 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="term"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="big"><span class="module-index">06</span><span class="module-title">主干大题</span><span class="module-desc">简答 · 论述 · 逻辑串联</span><span class="module-bottom"><span data-count="big">0 / 10 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="big"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="solo"><span class="module-index">07</span><span class="module-title">专题简答</span><span class="module-desc">专题整理 · 逻辑串联</span><span class="module-bottom"><span data-count="solo">0 / 12 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="solo"></span></span></button>
+<button type="button" class="tab-btn module-card" data-sec="all"><span class="module-index">08</span><span class="module-title">全部资料</span><span class="module-desc">浏览全部模块</span><span class="module-bottom"><span data-count="all">0 / 268 已掌握</span><span aria-hidden="true">→</span></span><span class="module-progress"><span data-progress="all"></span></span></button></nav>
+    </div>
+    <details class="study-controls" id="study-controls">
+      <summary>背诵设置 <span>模式、搜索、筛选</span></summary>
+      <div class="ctrl-row">
       <div class="mode-group" role="tablist">
         <button type="button" class="mode-btn active" data-mode="hide">点击显示答案</button>
         <button type="button" class="mode-btn" data-mode="cloze">只遮红字挖空</button>
@@ -540,16 +653,7 @@ body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box)>:not(.chain-
       <button type="button" class="ctrl-btn" id="btn-only-exam">🎯 只看考过真题</button>
       <input type="search" class="search-input" id="search-box" placeholder="搜关键词，如 七发 / 诗四家 / 杜甫">
     </div>
-    <div class="filter-row">
-      <button type="button" class="tab-btn active" data-sec="all">全部板块</button>
-      <button type="button" class="tab-btn" data-sec="obj">一·客观小题 155</button>
-      <button type="button" class="tab-btn" data-sec="ed">二A·编者选本 24</button>
-      <button type="button" class="tab-btn" data-sec="au">二A·作者作品 24</button>
-      <button type="button" class="tab-btn" data-sec="card">二B·文论资料卡 18</button>
-      <button type="button" class="tab-btn" data-sec="term">三·名词解释 25</button>
-      <button type="button" class="tab-btn" data-sec="big">四A·主干大题 10</button>
-      <button type="button" class="tab-btn" data-sec="solo">四B·专题简答 12</button>
-      <select class="tier-select" id="tier-select" title="按重要程度梯队筛选">
+      <div class="filter-row"><select class="tier-select" id="tier-select" title="按重要程度梯队筛选">
         <option value="all">全部梯队</option>
         <option value="1">仅第一梯队 ★必考</option>
         <option value="2">仅第二梯队 重点与指定题型</option>
@@ -557,8 +661,9 @@ body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box)>:not(.chain-
         <option value="4">仅第四梯队 熟悉与考研</option>
         <option value="5">仅第五梯队 李白小题</option>
         <option value="6">仅第六梯队 教材延伸与加粗</option>
-      </select>
-    </div>
+      <option value="7">第七梯队</option></select></div>
+    </details>
+    <p class="source-note">复习资料来源：<a href="https://github.com/jjy3423966612-netizen/guwenshi-fuxi" target="_blank" rel="noopener noreferrer">原项目</a> · 保留原有内容、题号和掌握记录功能。</p>
   </div>
 </header>
 
@@ -5870,6 +5975,7 @@ body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box)>:not(.chain-
       </div>
     </article></section>
   <div class="empty-state hidden" id="empty-state">没有匹配的考点，试试切换筛选条件或清空搜索词。</div>
+<footer class="focus-footer"><button class="nav-action" type="button" id="go-home-bottom">← 返回复习首页</button></footer>
 </main>
 
 <script>
@@ -6033,7 +6139,7 @@ body.logic-on.mode-hide .q-card:not(.open) .q-body:has(>.chain-box)>:not(.chain-
       currentSec = btn.dataset.sec;
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
       applyFilters();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: 'auto' });
     });
   });
 
@@ -6095,5 +6201,54 @@ document.addEventListener("click",e=>{
  const el=e.target.closest(".chain-step");
  if(el&&!el.disabled)show(el,el.getAttribute("aria-expanded")!=="true");
 });
-})();</script></body>
+})();</script>
+<script>
+(() => {
+  const tabs=Array.from(document.querySelectorAll('.module-card'));
+  const cards=Array.from(document.querySelectorAll('.q-card'));
+  const settings=document.getElementById('study-controls');
+  const title=document.getElementById('focus-title');
+  const count=document.getElementById('focus-count');
+  const fullscreen=document.getElementById('fullscreen');
+  let active=null, routing=false;
+  const getCards=key=>cards.filter(c=>key==='all'||c.dataset.sec===key);
+  function refresh(){
+    for(const tab of tabs){
+      const key=tab.dataset.sec, items=getCards(key), done=items.filter(c=>c.classList.contains('is-done')).length;
+      tab.querySelector('[data-count]').textContent=done+' / '+items.length+' 已掌握';
+      tab.querySelector('[data-progress]').style.width=(100*done/Math.max(items.length,1))+'%';
+    }
+    if(active){const items=getCards(active);count.textContent=items.length+' 道 · 已掌握 '+items.filter(c=>c.classList.contains('is-done')).length+' · 生疏 '+items.filter(c=>c.classList.contains('is-star')).length;}
+  }
+  function show(key, fromHash=false){
+    const tab=tabs.find(b=>b.dataset.sec===key);
+    active=tab?key:null;
+    document.body.classList.toggle('home-view',!tab);
+    document.body.classList.toggle('focus-view',!!tab);
+    settings.open=false;
+    if(tab){
+      title.textContent=tab.querySelector('.module-title').textContent;
+      if(fromHash){routing=true;tab.click();routing=false;}
+      if(!fromHash&&location.hash!=='#'+key)location.hash=key;
+    } else {
+      if(!fromHash&&location.hash!=='#home')location.hash='home';
+      tabs.forEach(t=>t.classList.remove('active'));
+      if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+    }
+    document.title=(tab?title.textContent+' · ':'')+'古文史复习';
+    refresh();window.scrollTo(0,0);
+  }
+  tabs.forEach(tab=>tab.addEventListener('click',()=>{if(!routing)show(tab.dataset.sec)}));
+  document.getElementById('go-home').onclick=()=>show(null);
+  document.getElementById('go-home-bottom').onclick=()=>show(null);
+  addEventListener('hashchange',()=>{const key=location.hash.slice(1);if(key!==active&&(key!=='home'||active))show(key,true)});
+  fullscreen.onclick=async()=>{try{if(document.fullscreenElement){await document.exitFullscreen()}else if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen();}else{fullscreen.textContent='已进入专注模式';}}catch(e){fullscreen.textContent='已进入专注模式';}};
+  addEventListener('fullscreenchange',()=>{fullscreen.textContent=document.fullscreenElement?'退出全屏':'全屏'});
+  if(!document.fullscreenEnabled)fullscreen.textContent='专注阅读';
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.fullscreenElement&&active&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){show(null)}});
+  new MutationObserver(refresh).observe(document.getElementById('stat-txt'),{childList:true,characterData:true,subtree:true});
+  show(location.hash.slice(1),true);
+})();
+</script>
+</body>
 </html>
